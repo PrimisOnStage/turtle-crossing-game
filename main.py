@@ -9,6 +9,7 @@ screen.setup(width=600, height=600)
 screen.tracer(0)
 screen.listen()
 
+
 player = Player()
 cars = CarManager()
 scoreboard = Scoreboard()
